@@ -1,0 +1,8 @@
+{
+  "name": "prodentist-clinic-nashik",
+  "version": "1.0.0",
+  "description": "Pro Dentist Dental Care & Implant Centre - Official Clinic Website (Nashik)",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

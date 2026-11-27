@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pro Dentist Dental Care &amp; Implant Centre Nashik | Best Dentist &amp; Implant Center — Dr. Amit Shinde</title>
+  <meta name="description" content="Pro Dentist Dental Care &amp; Implant Centre — trusted dental clinic in Nashik at R Parksyde Business Avenue, Indira Nagar Annex. Dental implants, painless root canal, clear aligners &amp; smile makeovers by Dr. Amit Shinde. Book appointment: +91 98230 00000.">
+  
+  <!-- GOOGLE FONTS (Sora + Plus Jakarta Sans) Matching Maid Dental -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- TAILWIND CSS CDN -->
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+
+  <style>
+    :root {
+      --teal-900: #082f47;
+      --teal-800: #0b436a;
+      --teal-700: #0e639c;
+      --teal-600: #1180c4;
+      --teal-500: #219fdc;
+      --teal-400: #4cb9e8;
+      --teal-100: #d8eefa;
+      --teal-50:  #edf7fd;
+      --mint:      #f6c877;
+      --amber:     #f5a623;
+      --orange:    #f47a20;
+      --bg:        #f5fafd;
+      --white:     #ffffff;
+      --ink:       #10293d;
+      --ink-soft:  #4a6070;
+      --font-head: 'Sora', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --card-shadow: 0 10px 40px -12px rgba(14, 99, 156, 0.18);
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-head {
+      font-family: var(--font-head);
+    }
+
+    .accent-gradient {
+      background: linear-gradient(120deg, var(--teal-500), var(--teal-700));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn-primary {
+      background: linear-gradient(120deg, var(--teal-500), var(--teal-700));
+      color: #ffffff;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px -6px rgba(14, 99, 156, 0.4);
+      transition: all 0.25s ease;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 12px 28px -6px rgba(14, 99, 156, 0.55);
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(120deg, #27b43e, #128c7e);
+      color: #ffffff;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px -6px rgba(39, 180, 62, 0.35);
+      transition: all 0.25s ease;
+    }
+    .btn-whatsapp:hover {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 12px 28px -6px rgba(39, 180, 62, 0.5);
+    }
+
+    /* Section pill tag */
+    .section-tag {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: var(--teal-100);
+      color: var(--teal-700);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .section-tag.dark {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--mint);
+    }
+
+    /* Hero rotating ring */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .spin-ring {
+      animation: spinSlow 40s linear infinite;
+    }
+
+    /* Floating button pulse animation */
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(39, 180, 62, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(39, 180, 62, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(39, 180, 62, 0); }
+    }
+    .pulse-whatsapp {
+      animation: pulseRing 2.2s infinite;
+    }
+
+    /* Service card top reveal border */
+    .service-card {
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 24px;
+      right: 24px;
+      height: 4px;
+      border-radius: 0 0 4px 4px;
+      background: linear-gradient(90deg, var(--teal-500), var(--teal-700));
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 45px -12px rgba(14, 99, 156, 0.22);
+    }
+    .service-card:hover::before {
+      opacity: 1;
+    }
+
+    /* Navbar Scrolled Glass */
+    .nav-scrolled {
+      background: rgba(255, 255, 255, 0.94) !important;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 4px 20px -4px rgba(8, 47, 71, 0.08);
+      padding-top: 10px !important;
+      padding-bottom: 10px !important;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#219fdc] selection:text-white">
+
+  <!-- ======================================================== -->
+  <!-- HEADER / NAVBAR (Exact Match to Maid Dental)             -->
+  <!-- ======================================================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 bg-white/70 backdrop-blur-md border-b border-[#0e639c]/10">
+    <div class="max-w-[1160px] w-[92%] mx-auto flex items-center justify-between">
+      
+      <!-- Brand Logo Badge -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-[46px] h-[46px] rounded-full bg-white border border-[#d8eefa] shadow-sm flex items-center justify-center font-black text-xl text-[#0e639c] group-hover:scale-105 transition-transform">
+          <svg class="w-6 h-6 text-[#1180c4]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2C7.5 2 4 4.5 4 8c0 2.2.8 4.2 2 5.5 1.5 1.7 1.7 3.5 1.8 5.5.1 1.6 1.3 2.8 2.9 2.8h2.6c1.6 0 2.8-1.2 2.9-2.8.1-2 .3-3.8 1.8-5.5 1.2-1.3 2-3.3 2-5.5 0-3.5-3.5-6-8-6z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block text-lg sm:text-xl font-extrabold tracking-tight text-[#082f47] font-head leading-none">
+            Pro Dentist<span class="text-[#219fdc]">.</span>
+          </span>
+          <span class="block text-[9px] sm:text-[10px] font-bold tracking-widest uppercase text-[#219fdc] mt-1">
+            DENTAL CARE &amp; IMPLANT CENTRE · NASHIK
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-[14px] font-semibold text-[#10293d]">
+        <a href="#services" class="hover:text-[#0e639c] transition-colors py-1">Services</a>
+        <a href="#doctor" class="hover:text-[#0e639c] transition-colors py-1">Our Doctor</a>
+        <a href="#why-us" class="hover:text-[#0e639c] transition-colors py-1">Why Us</a>
+        <a href="#reviews" class="hover:text-[#0e639c] transition-colors py-1">Reviews</a>
+        <a href="#location" class="hover:text-[#0e639c] transition-colors py-1">Location</a>
+      </nav>
+
+      <!-- Desktop CTA Phone -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="tel:+919823000000" class="btn-primary flex items-center gap-2 px-5 py-2.5 text-xs sm:text-sm font-bold">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span>+91 98230 00000</span>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button onclick="toggleMobileMenu()" aria-label="Toggle navigation" class="lg:hidden p-2 rounded-xl text-[#082f47] hover:bg-[#d8eefa]/50 transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- MOBILE MENU DRAWER (Dark Frosted Overlay matching Maid Dental) -->
+  <div id="mobileDrawer" class="fixed inset-0 z-50 bg-[#082f47]/95 backdrop-blur-xl hidden flex-col justify-center items-center p-6 text-white text-center transition-all duration-300">
+    <button onclick="toggleMobileMenu()" class="absolute top-6 right-6 w-11 h-11 rounded-full bg-white/10 text-white flex items-center justify-center text-xl hover:bg-white/20 transition-all">✕</button>
+    <div class="space-y-6 text-xl font-bold font-head">
+      <div><a href="#services" onclick="toggleMobileMenu()" class="hover:text-[#4cb9e8] transition-colors">Services</a></div>
+      <div><a href="#doctor" onclick="toggleMobileMenu()" class="hover:text-[#4cb9e8] transition-colors">Our Doctor</a></div>
+      <div><a href="#why-us" onclick="toggleMobileMenu()" class="hover:text-[#4cb9e8] transition-colors">Why Us</a></div>
+      <div><a href="#reviews" onclick="toggleMobileMenu()" class="hover:text-[#4cb9e8] transition-colors">Reviews</a></div>
+      <div><a href="#location" onclick="toggleMobileMenu()" class="hover:text-[#4cb9e8] transition-colors">Location</a></div>
+      <div class="pt-4">
+        <a href="#inquiry" onclick="toggleMobileMenu()" class="btn-primary inline-flex items-center gap-2 px-8 py-3.5 text-base font-bold">
+          <span>Book Appointment</span>
+        </a>
+      </div>
+      <div class="pt-2 text-sm text-[#4cb9e8]">
+        📞 Helpline: <a href="tel:+919823000000" class="underline">+91 98230 00000</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 1: HERO (Matching Maid Dental 2-Col Layout)     -->
+  <!-- ======================================================== -->
+  <section id="top" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden" style="background: linear-gradient(160deg, #f2fbfc 0%, #e8f7f8 100%);">
+    
+    <!-- Soft Decorative Ambient Glows -->
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-[#4cb9e8]/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-[450px] h-[450px] rounded-full bg-[#f6c877]/20 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-[1160px] w-[92%] mx-auto relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Left Hero Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          
+          <!-- Top Pill Badge with Pulsing Green Dot -->
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#d8eefa] shadow-xs text-xs font-bold text-[#0e639c]">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#27b43e] animate-pulse"></span>
+            <span>Serving Indira Nagar Annex &amp; Parksyde Since 2018</span>
+          </div>
+
+          <!-- Main Hero H1 -->
+          <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-[#10293d] tracking-tight leading-[1.14]">
+            Your Smile Deserves <br class="hidden sm:inline">
+            <span class="accent-gradient">Expert Dental Care</span>
+          </h1>
+
+          <!-- Lead Paragraph -->
+          <p class="text-base sm:text-lg text-[#4a6070] font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            Pro Dentist Dental Care &amp; Implant Centre offers painless, advanced and ethical dental treatments — dental implants, single-sitting root canals, clear aligners &amp; smile makeovers — by Dr. Amit Shinde, conveniently located at R Parksyde Business Avenue, Nashik.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#inquiry" class="btn-primary w-full sm:w-auto px-8 py-4 text-sm sm:text-base font-bold flex items-center justify-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span>Book Appointment</span>
+            </a>
+            <a href="https://wa.me/919823000000?text=Hello%20Pro%20Dentist%20Clinic.%20I%20would%20like%20to%20consult%20Dr.%20Amit%20Shinde." target="_blank" class="btn-whatsapp w-full sm:w-auto px-7 py-4 text-sm sm:text-base font-bold flex items-center justify-center gap-2">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.592 2.654-.696c1.004.579 1.777.883 2.806.883 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.587-5.766-5.768-5.766zm9.969 5.766c0 5.503-4.467 9.97-9.969 9.97-1.748 0-3.385-.45-4.819-1.239l-5.212 1.366 1.39-5.077c-.88-1.488-1.39-3.218-1.39-5.02 0-5.503 4.468-9.97 9.97-9.97 5.503 0 9.97 4.467 9.97 9.97z"/></svg>
+              <span>WhatsApp Us</span>
+            </a>
+          </div>
+
+          <!-- Inline Trust Row (3 Metrics) -->
+          <div class="grid grid-cols-3 gap-4 pt-8 border-t border-[#1180c4]/15">
+            <div>
+              <div class="text-2xl sm:text-3xl font-black text-[#0e639c] font-head">4.9★</div>
+              <div class="text-xs text-[#4a6070] font-medium mt-0.5">280+ Patient Reviews</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-black text-[#0e639c] font-head">12+</div>
+              <div class="text-xs text-[#4a6070] font-medium mt-0.5">Years Experience</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-black text-[#0e639c] font-head">100m</div>
+              <div class="text-xs text-[#4a6070] font-medium mt-0.5">From Parksyde Gate</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Hero Visual (Tooth Stage + Rotating Ring + 3 Floating Chips) -->
+        <div class="lg:col-span-5 flex justify-center relative">
+          <div class="relative w-[340px] h-[340px] sm:w-[420px] sm:h-[420px] flex items-center justify-center">
+            
+            <!-- Rotating Dashed Ring -->
+            <div class="spin-ring absolute inset-0 rounded-full border-2 border-dashed border-[#219fdc]/35"></div>
+            
+            <!-- Core Stage -->
+            <div class="w-[240px] h-[240px] sm:w-[280px] sm:h-[280px] rounded-full bg-gradient-to-tr from-white to-[#edf7fd] shadow-2xl border-4 border-white flex flex-col items-center justify-center p-6 text-center">
+              <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-[#0e639c] to-[#219fdc] text-white flex items-center justify-center font-black text-3xl shadow-lg shadow-[#0e639c]/25 mb-3">
+                PD
+              </div>
+              <h3 class="text-base font-extrabold text-[#082f47] font-head leading-tight">Pro Dentist</h3>
+              <p class="text-[10px] font-bold text-[#0e639c] tracking-wider uppercase mt-1">Implant Centre · Nashik</p>
+              <span class="mt-2 text-[11px] text-[#4a6070] font-semibold">Parksyde Avenue</span>
+            </div>
+
+            <!-- Floating Chip 1 (Top-Left: 98% Recommend) -->
+            <div class="absolute -top-3 -left-4 sm:top-2 sm:left-0 bg-white px-3.5 py-2 rounded-2xl shadow-lg border border-[#1180c4]/15 flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-[#f5a623] to-[#f47a20] text-white flex items-center justify-center font-bold text-xs">
+                ★
+              </div>
+              <div class="text-left">
+                <div class="text-xs font-black text-[#10293d] font-head">98% Recommend</div>
+                <div class="text-[10px] text-[#4a6070]">Verified patients</div>
+              </div>
+            </div>
+
+            <!-- Floating Chip 2 (Bottom-Right: Painless Treatments) -->
+            <div class="absolute -bottom-3 -right-2 sm:bottom-4 sm:right-0 bg-white px-3.5 py-2 rounded-2xl shadow-lg border border-[#1180c4]/15 flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-[#1180c4] to-[#219fdc] text-white flex items-center justify-center font-bold text-xs">
+                🛡️
+              </div>
+              <div class="text-left">
+                <div class="text-xs font-black text-[#10293d] font-head">Painless Treatments</div>
+                <div class="text-[10px] text-[#4a6070]">Advanced rotary endo</div>
+              </div>
+            </div>
+
+            <!-- Floating Chip 3 (Bottom-Left: Parksyde Avenue Location) -->
+            <div class="absolute bottom-6 -left-6 sm:bottom-12 sm:-left-4 bg-white px-3.5 py-2 rounded-2xl shadow-lg border border-[#1180c4]/15 flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-[#082f47] to-[#0e639c] text-white flex items-center justify-center font-bold text-xs">
+                📍
+              </div>
+              <div class="text-left">
+                <div class="text-xs font-black text-[#10293d] font-head">Parksyde Avenue</div>
+                <div class="text-[10px] text-[#4a6070]">Basement parking · Lift</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 2: CLINIC STATISTICS (Matching Maid Dental)      -->
+  <!-- ======================================================== -->
+  <section class="py-16 bg-[#f5fafd] border-b border-[#0e639c]/10">
+    <div class="max-w-[1160px] w-[92%] mx-auto">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <div class="bg-white p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm text-center">
+          <div class="text-3xl sm:text-4xl font-black text-[#0e639c] font-head">12+</div>
+          <div class="text-xs sm:text-sm font-bold text-[#10293d] mt-2">Years of Experience</div>
+          <p class="text-[11px] text-[#4a6070] mt-1">Specialized clinical dentistry</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm text-center">
+          <div class="text-3xl sm:text-4xl font-black text-[#0e639c] font-head">8,500+</div>
+          <div class="text-xs sm:text-sm font-bold text-[#10293d] mt-2">Happy Patients Treated</div>
+          <p class="text-[11px] text-[#4a6070] mt-1">Across Nashik &amp; Pathardi Rd</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm text-center">
+          <div class="text-3xl sm:text-4xl font-black text-[#0e639c] font-head">100%</div>
+          <div class="text-xs sm:text-sm font-bold text-[#10293d] mt-2">Class-B Sterilization</div>
+          <p class="text-[11px] text-[#4a6070] mt-1">Pouches opened chairside</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm text-center">
+          <div class="text-3xl sm:text-4xl font-black text-[#0e639c] font-head">4.9★</div>
+          <div class="text-xs sm:text-sm font-bold text-[#10293d] mt-2">Patient Confidence</div>
+          <p class="text-[11px] text-[#4a6070] mt-1">280+ verified Google reviews</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 3: SERVICES (8 Cards Matching Maid Dental Grid) -->
+  <!-- ======================================================== -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-[1160px] w-[92%] mx-auto">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="section-tag">OUR TREATMENTS</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-[#10293d] mt-3 font-head">
+          Complete Dental Care, <span class="accent-gradient">All Under One Roof</span>
+        </h2>
+        <p class="text-[#4a6070] text-sm sm:text-base mt-3 leading-relaxed">
+          From routine checkups to advanced implants — every treatment is done with modern equipment, genuine advice and honest pricing.
+        </p>
+      </div>
+
+      <!-- 8 Services Grid (4 Columns x 2 Rows) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- 1. Dental Implants -->
+        <div class="service-card bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 flex flex-col justify-between">
+          <div>
+            <div class="w-[58px] h-[58px] rounded-2xl bg-[#d8eefa] text-[#0e639c] flex items-center justify-center text-2xl mb-5">
+              🦷
+            </div>
+            <h3 class="text-lg font-bold text-[#10293d] font-head">Dental Implants</h3>
+            <p class="text-xs text-[#4a6070] mt-2.5 leading-relaxed">
+              Permanent, natural-looking replacement for missing teeth with advanced biocompatible Swiss titanium technology.
+            </p>
+          </div>
+          <a href="#inquiry" class="mt-6 text-xs font-bold text-[#0e639c] hover:text-[#219fdc] flex items-center gap-1">
+            <span>Learn More</span> <span>→</span>
+          </a>
+        </div>
+
+        <!-- 2. Root Canal Treatment -->
+        <div class="service-card bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 flex flex-col justify-between">
+          <div>
+            <div class="w-[58px] h-[58px] rounded-2xl bg-[#d8eefa] text-[#0e639c] flex items-center justify-center text-2xl mb-5">
+              🛡️
+            </div>
+            <h3 class="text-lg font-bold text-[#10293d] font-head">Root Canal Treatment</h3>
+            <p class="text-xs text-[#4a6070] mt-2.5 leading-relaxed">
+              Painless, single-visit RCT using computerized apex locators that saves your natural tooth and relieves pain fast.
+            </p>
+          </div>
+          <a href="#inquiry" class="mt-6 text-xs font-bold text-[#0e639c] hover:text-[#219fdc] flex items-center gap-1">
+            <span>Learn More</span> <span>→</span>
+          </a>
+        </div>
+
+        <!-- 3. Braces & Aligners -->
+        <div class="service-card bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 flex flex-col justify-between">
+          <div>
+            <div class="w-[58px] h-[58px] rounded-2xl bg-[#d8eefa] text-[#0e639c] flex items-center justify-center text-2xl mb-5">
+              ✨
+            </div>
+            <h3 class="text-lg font-bold text-[#10293d] font-head">Braces &amp; Aligners</h3>
+            <p class="text-xs text-[#4a6070] mt-2.5 leading-relaxed">
+              Metal, ceramic braces and clear invisible aligners to straighten teeth comfortably without embarrassing wires.
+            </p>
+          </div>
+          <a href="#inquiry" class="mt-6 text-xs font-bold text-[#0e639c] hover:text-[#219fdc] flex items-center gap-1">
+            <span>Learn More</span> <span>→</span>
+          </a>
+        </div>
+
+        <!-- 4. Teeth Whitening -->
+        <div class="service-card bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 flex flex-col justify-between">
+          <div>
+            <div class="w-[58px] h-[58px] rounded-2xl bg-[#d8eefa] text-[#0e639c] flex items-center justify-center text-2xl mb-5">
+              💎
+            </div>
+            <h3 class="text-lg font-bold text-[#10293d] font-head">Teeth Whitening</h3>
+            <p class="text-xs text-[#4a6070] mt-2.5 leading-relaxed">
+              Professional in-clinic whitening for a visibly brighter, sparkling smile in a safe, monitored 40-minute session.
+            </p>
+          </div>
+          <a href="#inquiry" class="mt-6 text-xs font-bold text-[#0e639c] hover:text-[#219fdc] flex items-center gap-1">
+            <span>Learn More</span> <span>→</span>
+          </a>
+        </div>
+
+        <!-- 5. Smile Makeover -->
+        <div class="service-card bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 flex flex-col justify-between">
+          <div>
+            <div class="w-[58px] h-[58px] rounded-2xl bg-[#d8eefa] text-[#0e639c] flex items-center justify-center text-2xl mb-5">
+              👑
+            </div>
+            <h3 class="text-lg font-bold text-[#10293d] font-head">Smile Makeover</h3>
+            <p class="text-xs text-[#4a6070] mt-2.5 leading-relaxed">
+              Porcelain veneers, cosmetic contouring and full smile design tailored precisely to your facial aesthetics.
+            </p>
+          </div>
+          <a href="#inquiry" class="mt-6 text-xs font-bold text-[#0e639c] hover:text-[#219fdc] flex items-center gap-1">
+            <span>Learn More</span> <span>→</span>
+          </a>
+        </div>
+
+        <!-- 6. Pediatric Dentistry -->
+        <div class="service-card bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 flex flex-col justify-between">
+          <div>
+            <div class="w-[58px] h-[58px] rounded-2xl bg-[#d8eefa] text-[#0e639c] flex items-center justify-center text-2xl mb-5">
+              🧸
+            </div>
+            <h3 class="text-lg font-bold text-[#10293d] font-head">Pediatric Dentistry</h3>
+            <p class="text-xs text-[#4a6070] mt-2.5 leading-relaxed">
+              Gentle, friendly dental care that keeps kids relaxed, fearless, and cavity-free with fluoride varnish and sealants.
+            </p>
+          </div>
+          <a href="#inquiry" class="mt-6 text-xs font-bold text-[#0e639c] hover:text-[#219fdc] flex items-center gap-1">
+            <span>Learn More</span> <span>→</span>
+          </a>
+        </div>
+
+        <!-- 7. Tooth Extraction -->
+        <div class="service-card bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 flex flex-col justify-between">
+          <div>
+            <div class="w-[58px] h-[58px] rounded-2xl bg-[#d8eefa] text-[#0e639c] flex items-center justify-center text-2xl mb-5">
+              ⚡
+            </div>
+            <h3 class="text-lg font-bold text-[#10293d] font-head">Tooth Extraction</h3>
+            <p class="text-xs text-[#4a6070] mt-2.5 leading-relaxed">
+              Safe, atraumatic removal of deeply decayed or impacted wisdom teeth with minimal discomfort and fast healing.
+            </p>
+          </div>
+          <a href="#inquiry" class="mt-6 text-xs font-bold text-[#0e639c] hover:text-[#219fdc] flex items-center gap-1">
+            <span>Learn More</span> <span>→</span>
+          </a>
+        </div>
+
+        <!-- 8. Checkup & Digital X-Ray -->
+        <div class="service-card bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 flex flex-col justify-between">
+          <div>
+            <div class="w-[58px] h-[58px] rounded-2xl bg-[#d8eefa] text-[#0e639c] flex items-center justify-center text-2xl mb-5">
+              🩻
+            </div>
+            <h3 class="text-lg font-bold text-[#10293d] font-head">Checkup &amp; Digital X-Ray</h3>
+            <p class="text-xs text-[#4a6070] mt-2.5 leading-relaxed">
+              Complete examination with ultrasonic scaling, polishing, and instant chairside digital radiovisiography.
+            </p>
+          </div>
+          <a href="#inquiry" class="mt-6 text-xs font-bold text-[#0e639c] hover:text-[#219fdc] flex items-center gap-1">
+            <span>Learn More</span> <span>→</span>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 4: MEET YOUR DENTIST (Dark Teal Section)        -->
+  <!-- ======================================================== -->
+  <section id="doctor" class="py-24 text-white" style="background: linear-gradient(160deg, #082f47 0%, #0b436a 55%, #0e639c 100%);">
+    <div class="max-w-[1160px] w-[92%] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Doctor Portrait / Visual -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-[380px] aspect-[0.9] rounded-[32px] bg-white/10 backdrop-blur-md border border-white/20 p-4 shadow-2xl flex flex-col items-center justify-center text-center">
+            
+            <div class="w-36 h-36 rounded-full bg-gradient-to-tr from-[#219fdc] to-[#4cb9e8] p-1 shadow-xl mb-4">
+              <div class="w-full h-full rounded-full bg-[#082f47] flex items-center justify-center text-5xl">
+                👨‍⚕️
+              </div>
+            </div>
+
+            <div class="absolute bottom-6 left-6 right-6 bg-white rounded-2xl p-4 shadow-xl text-center text-[#10293d]">
+              <h3 class="text-lg font-bold font-head text-[#082f47]">Dr. Amit Shinde</h3>
+              <p class="text-xs font-bold text-[#0e639c]">BDS, MDS · Chief Implantologist &amp; Surgeon</p>
+              <div class="text-[10px] text-[#4a6070] mt-0.5">MSDC Reg #A-24819 · IDA Certified</div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Doctor Bio & Bullet Points -->
+        <div class="lg:col-span-7 space-y-6">
+          
+          <span class="section-tag dark">MEET YOUR DENTIST</span>
+          
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white font-head leading-tight">
+            12+ Years of Gentle, Honest Dentistry
+          </h2>
+
+          <p class="text-slate-200 text-sm sm:text-base leading-relaxed font-normal">
+            Dr. Amit Shinde founded Pro Dentist Dental Care &amp; Implant Centre with one simple belief — quality dental care should be honest, completely painless, and transparent for every family in Nashik. Today, hundreds of families across Indira Nagar, Pathardi Road, and Parksyde trust him with their smiles.
+          </p>
+
+          <!-- 4 Bullet points with warm gold check icons -->
+          <div class="space-y-3.5 pt-2 text-xs sm:text-sm text-slate-100">
+            <div class="flex items-start gap-3">
+              <div class="w-5 h-5 rounded-full bg-[#f6c877] text-[#082f47] font-black text-xs flex items-center justify-center shrink-0 mt-0.5">✓</div>
+              <span><strong>BDS, MDS in Implantology &amp; Restorative Dentistry</strong> — practicing since 2012</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-5 h-5 rounded-full bg-[#f6c877] text-[#082f47] font-black text-xs flex items-center justify-center shrink-0 mt-0.5">✓</div>
+              <span><strong>Active Member of Indian Dental Association (IDA)</strong> &amp; Maharashtra State Dental Council</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-5 h-5 rounded-full bg-[#f6c877] text-[#082f47] font-black text-xs flex items-center justify-center shrink-0 mt-0.5">✓</div>
+              <span><strong>Specialist in Swiss dental implants</strong>, single-sitting painless RCTs, and clear aligners</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-5 h-5 rounded-full bg-[#f6c877] text-[#082f47] font-black text-xs flex items-center justify-center shrink-0 mt-0.5">✓</div>
+              <span><strong>Zero overtreatment pledge</strong> — transparent diagnosis explained on chairside digital X-ray monitors</span>
+            </div>
+          </div>
+
+          <!-- Doctor CTA Button -->
+          <div class="pt-4">
+            <a href="#inquiry" class="btn-primary inline-flex items-center gap-2 px-8 py-4 text-sm font-bold">
+              <span>Consult Dr. Amit Shinde</span>
+              <span>→</span>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 5: WHY CHOOSE US (6 Cards Matching Maid Dental) -->
+  <!-- ======================================================== -->
+  <section id="why-us" class="py-20 bg-[#f5fafd]">
+    <div class="max-w-[1160px] w-[92%] mx-auto">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="section-tag">WHY CHOOSE US</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-[#10293d] mt-3 font-head">
+          Why Nashik Trusts <span class="accent-gradient">Pro Dentist Clinic</span>
+        </h2>
+        <p class="text-[#4a6070] text-sm sm:text-base mt-3 leading-relaxed">
+          We keep dentistry simple — genuine advice, transparent pricing and treatments that put your comfort first.
+        </p>
+      </div>
+
+      <!-- 6 Horizontal Cards Grid (3 Columns x 2 Rows) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <div class="bg-white p-6 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex items-start gap-4">
+          <div class="w-[52px] h-[52px] rounded-2xl bg-gradient-to-tr from-[#0e639c] to-[#219fdc] text-white flex items-center justify-center text-xl shrink-0">
+            ⏳
+          </div>
+          <div>
+            <h3 class="text-base font-bold text-[#10293d] font-head">12+ Years Experience</h3>
+            <p class="text-xs text-[#4a6070] mt-1.5 leading-relaxed">
+              Trusted doctor-led dental care by Dr. Amit Shinde and experienced specialists.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex items-start gap-4">
+          <div class="w-[52px] h-[52px] rounded-2xl bg-gradient-to-tr from-[#0e639c] to-[#219fdc] text-white flex items-center justify-center text-xl shrink-0">
+            🩻
+          </div>
+          <div>
+            <h3 class="text-base font-bold text-[#10293d] font-head">In-Clinic Digital X-Ray</h3>
+            <p class="text-xs text-[#4a6070] mt-1.5 leading-relaxed">
+              Immediate RVG imaging facility right in the operatory chair — no running around to external labs.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex items-start gap-4">
+          <div class="w-[52px] h-[52px] rounded-2xl bg-gradient-to-tr from-[#0e639c] to-[#219fdc] text-white flex items-center justify-center text-xl shrink-0">
+            ⭐
+          </div>
+          <div>
+            <h3 class="text-base font-bold text-[#10293d] font-head">4.9★ Patient Rating</h3>
+            <p class="text-xs text-[#4a6070] mt-1.5 leading-relaxed">
+              Over 280+ verified 5-star reviews from families across Indira Nagar and Parksyde.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex items-start gap-4">
+          <div class="w-[52px] h-[52px] rounded-2xl bg-gradient-to-tr from-[#0e639c] to-[#219fdc] text-white flex items-center justify-center text-xl shrink-0">
+            🅿️
+          </div>
+          <div>
+            <h3 class="text-base font-bold text-[#10293d] font-head">Reserved Basement Parking</h3>
+            <p class="text-xs text-[#4a6070] mt-1.5 leading-relaxed">
+              R Parksyde Business Avenue features dedicated basement parking with direct elevator access.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex items-start gap-4">
+          <div class="w-[52px] h-[52px] rounded-2xl bg-gradient-to-tr from-[#0e639c] to-[#219fdc] text-white flex items-center justify-center text-xl shrink-0">
+            🧼
+          </div>
+          <div>
+            <h3 class="text-base font-bold text-[#10293d] font-head">Class-B Sterilization</h3>
+            <p class="text-xs text-[#4a6070] mt-1.5 leading-relaxed">
+              Hospital-grade autoclave pouches opened exclusively in front of each patient. 100% sterile guarantee.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex items-start gap-4">
+          <div class="w-[52px] h-[52px] rounded-2xl bg-gradient-to-tr from-[#0e639c] to-[#219fdc] text-white flex items-center justify-center text-xl shrink-0">
+            📜
+          </div>
+          <div>
+            <h3 class="text-base font-bold text-[#10293d] font-head">IDA &amp; MSDC Certified</h3>
+            <p class="text-xs text-[#4a6070] mt-1.5 leading-relaxed">
+              Certified member of Indian Dental Association and Maharashtra State Dental Council.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 6: PATIENT REVIEWS (Matching Maid Dental)        -->
+  <!-- ======================================================== -->
+  <section id="reviews" class="py-20 bg-white">
+    <div class="max-w-[1160px] w-[92%] mx-auto">
+      
+      <!-- Reviews Header with Rating Summary Card -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16 pb-8 border-b border-[#0e639c]/10">
+        <div>
+          <span class="section-tag">PATIENT REVIEWS</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-[#10293d] mt-3 font-head">
+            Real Smiles, <span class="accent-gradient">Real Stories</span>
+          </h2>
+          <p class="text-[#4a6070] text-sm sm:text-base mt-2 max-w-xl">
+            98% of patients recommend us — here's what they say about their experience at our Parksyde Avenue clinic.
+          </p>
+        </div>
+
+        <!-- Rating Summary Card -->
+        <div class="bg-[#edf7fd] p-6 rounded-[24px] border border-[#1180c4]/20 flex items-center gap-5 shrink-0">
+          <div class="text-4xl sm:text-5xl font-black text-[#0e639c] font-head">4.9</div>
+          <div>
+            <div class="text-[#f5a623] text-sm">★★★★★</div>
+            <div class="text-xs font-bold text-[#10293d] mt-1">280+ verified patient votes</div>
+            <div class="text-[11px] text-[#4a6070]">98% recommend on Google &amp; Practo</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Reviews Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Review 1 -->
+        <div class="bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-[#f5a623] text-sm">★★★★★</div>
+            <p class="text-xs sm:text-sm text-[#4a6070] leading-relaxed italic">
+              "Got my root canal done by Dr. Shinde — completely painless and finished in a single sitting! The clinic is spotless and the doctor explains everything on the digital screen clearly before starting."
+            </p>
+            <span class="inline-block px-3 py-1 rounded-full text-[10px] font-bold bg-[#edf7fd] text-[#0e639c]">
+              Painless Single-Sitting RCT
+            </span>
+          </div>
+          <div class="mt-6 pt-4 border-t border-[#1180c4]/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-[#0e639c] text-white font-bold text-xs flex items-center justify-center">
+              RV
+            </div>
+            <div>
+              <div class="text-xs font-bold text-[#10293d]">Rajesh Varma</div>
+              <div class="text-[10px] text-[#4a6070]">Resident, Parksyde Residences</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-[#f5a623] text-sm">★★★★★</div>
+            <p class="text-xs sm:text-sm text-[#4a6070] leading-relaxed italic">
+              "Best dentist in Indira Nagar! I was terrified of dental implants, but Dr. Amit made the entire process so comfortable. My new implant crown feels and chews exactly like a natural tooth."
+            </p>
+            <span class="inline-block px-3 py-1 rounded-full text-[10px] font-bold bg-[#edf7fd] text-[#0e639c]">
+              Swiss Dental Implant
+            </span>
+          </div>
+          <div class="mt-6 pt-4 border-t border-[#1180c4]/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-[#0e639c] text-white font-bold text-xs flex items-center justify-center">
+              PD
+            </div>
+            <div>
+              <div class="text-xs font-bold text-[#10293d]">Pooja Deshmukh</div>
+              <div class="text-[10px] text-[#4a6070]">Indira Nagar Annex</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-[#f5a623] text-sm">★★★★★</div>
+            <p class="text-xs sm:text-sm text-[#4a6070] leading-relaxed italic">
+              "Very genuine doctor. Zero unnecessary treatments suggested, pricing is 100% transparent, and having reserved basement parking with a lift makes visits with elderly parents so easy."
+            </p>
+            <span class="inline-block px-3 py-1 rounded-full text-[10px] font-bold bg-[#edf7fd] text-[#0e639c]">
+              Family Preventive Care
+            </span>
+          </div>
+          <div class="mt-6 pt-4 border-t border-[#1180c4]/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-[#0e639c] text-white font-bold text-xs flex items-center justify-center">
+              AS
+            </div>
+            <div>
+              <div class="text-xs font-bold text-[#10293d]">Aditya Shinde</div>
+              <div class="text-[10px] text-[#4a6070]">Wadala-Pathardi Road</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-[#f5a623] text-sm">★★★★★</div>
+            <p class="text-xs sm:text-sm text-[#4a6070] leading-relaxed italic">
+              "Took my 7-year-old daughter for tooth cavity filling. The doctor was so gentle and friendly that she didn't cry even for a single second! Highly recommend for children's dental care."
+            </p>
+            <span class="inline-block px-3 py-1 rounded-full text-[10px] font-bold bg-[#edf7fd] text-[#0e639c]">
+              Pediatric Dentistry
+            </span>
+          </div>
+          <div class="mt-6 pt-4 border-t border-[#1180c4]/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-[#0e639c] text-white font-bold text-xs flex items-center justify-center">
+              NP
+            </div>
+            <div>
+              <div class="text-xs font-bold text-[#10293d]">Neeta Patil</div>
+              <div class="text-[10px] text-[#4a6070]">Guru Gobind Singh College Area</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 5 -->
+        <div class="bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-[#f5a623] text-sm">★★★★★</div>
+            <p class="text-xs sm:text-sm text-[#4a6070] leading-relaxed italic">
+              "In-clinic digital X-ray is such a blessing! In 3 seconds the doctor diagnosed my wisdom tooth problem and extracted it painlessly. Didn't have any swelling the next day."
+            </p>
+            <span class="inline-block px-3 py-1 rounded-full text-[10px] font-bold bg-[#edf7fd] text-[#0e639c]">
+              Digital X-Ray &amp; Extraction
+            </span>
+          </div>
+          <div class="mt-6 pt-4 border-t border-[#1180c4]/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-[#0e639c] text-white font-bold text-xs flex items-center justify-center">
+              AJ
+            </div>
+            <div>
+              <div class="text-xs font-bold text-[#10293d]">Dr. Anand Joshi</div>
+              <div class="text-[10px] text-[#4a6070]">Sharayu Nagar, Nashik</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 6 -->
+        <div class="bg-[#f5fafd] p-7 rounded-[24px] border border-[#1180c4]/15 shadow-sm flex flex-col justify-between">
+          <div class="space-y-3">
+            <div class="text-[#f5a623] text-sm">★★★★★</div>
+            <p class="text-xs sm:text-sm text-[#4a6070] leading-relaxed italic">
+              "Had my teeth whitened before my brother's wedding. Looked 10 times brighter and didn't feel any sensitivity at all. Truly a modern clinic right here in our neighborhood."
+            </p>
+            <span class="inline-block px-3 py-1 rounded-full text-[10px] font-bold bg-[#edf7fd] text-[#0e639c]">
+              Laser Teeth Whitening
+            </span>
+          </div>
+          <div class="mt-6 pt-4 border-t border-[#1180c4]/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-[#0e639c] text-white font-bold text-xs flex items-center justify-center">
+              SW
+            </div>
+            <div>
+              <div class="text-xs font-bold text-[#10293d]">Sneha Wagh</div>
+              <div class="text-[10px] text-[#4a6070]">Ashoka Marg, Nashik</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 7: CLINIC LOCATION (Map Card Matching Maid)      -->
+  <!-- ======================================================== -->
+  <section id="location" class="py-20 bg-[#f5fafd] border-y border-[#0e639c]/10">
+    <div class="max-w-[1160px] w-[92%] mx-auto">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="section-tag">OUR LOCATION</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-[#10293d] mt-3 font-head">
+          Easy Access, <span class="accent-gradient">Dedicated Parking</span>
+        </h2>
+        <p class="text-[#4a6070] text-sm sm:text-base mt-3 leading-relaxed">
+          Conveniently situated at R Parksyde Business Avenue, just 100 meters from Parksyde Residences main entrance.
+        </p>
+      </div>
+
+      <!-- Single Comprehensive Location Showcase Card -->
+      <div class="bg-white rounded-[28px] border border-[#1180c4]/15 shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+        
+        <!-- Left: Google Maps Interactive Embed -->
+        <div class="lg:col-span-7 h-[340px] lg:h-auto min-h-[340px] bg-slate-200">
+          <iframe 
+            title="Pro Dentist Clinic Location Map"
+            src="https://www.google.com/maps?q=Parksyde+Business+Avenue+Indira+Nagar+Pathardi+Road+Nashik&output=embed" 
+            class="w-full h-full border-0" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <!-- Right: Clinic Information & CTAs -->
+        <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between space-y-6">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-[10px] font-bold bg-[#edf7fd] text-[#0e639c] uppercase tracking-wider">
+              FLAGSHIP IMPLANT CENTRE
+            </span>
+            <h3 class="text-2xl font-black text-[#082f47] font-head mt-2">
+              Pro Dentist Dental Care &amp; Implant Centre
+            </h3>
+            
+            <div class="space-y-4 mt-5 text-xs sm:text-sm text-[#4a6070]">
+              <div class="flex items-start gap-3">
+                <span class="text-[#219fdc] text-base shrink-0 mt-0.5">📍</span>
+                <div>
+                  <strong class="text-[#10293d]">Address:</strong><br>
+                  Shop No. 14 &amp; 15, Ground Floor, R Parksyde Business Avenue,<br>
+                  Indira Nagar - Pathardi Road, Nashik - 422010.
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <span class="text-[#219fdc] text-base shrink-0 mt-0.5">🏢</span>
+                <div>
+                  <strong class="text-[#10293d]">Landmarks:</strong><br>
+                  100 meters from Parksyde Residences main entrance gate · 700m from Guru Gobind Singh College.
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <span class="text-[#219fdc] text-base shrink-0 mt-0.5">🕒</span>
+                <div>
+                  <strong class="text-[#10293d]">OPD Timings:</strong><br>
+                  Mon – Sat · 10:00 AM – 2:00 PM &amp; 5:00 PM – 9:00 PM<br>
+                  <span class="text-[11px] text-[#0e639c] font-semibold">Sunday Emergency: On Prior Call</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <span class="text-[#219fdc] text-base shrink-0 mt-0.5">🚗</span>
+                <div>
+                  <strong class="text-[#10293d]">Parking:</strong><br>
+                  Free Reserved Basement Parking with direct Elevator access straight to clinic reception.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dual Action Buttons -->
+          <div class="grid grid-cols-2 gap-3 pt-3 border-t border-[#1180c4]/10">
+            <a href="tel:+919823000000" class="btn-primary py-3 text-xs font-bold text-center flex items-center justify-center gap-1.5">
+              <span>📞 Call Helpline</span>
+            </a>
+            <a href="https://wa.me/919823000000?text=Hello%20Pro%20Dentist%20Desk.%20I%20need%20directions%20or%20appointment." target="_blank" class="btn-whatsapp py-3 text-xs font-bold text-center flex items-center justify-center gap-1.5">
+              <span>💬 WhatsApp Desk</span>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 8: BOOK APPOINTMENT / INQUIRY (Dark Teal)       -->
+  <!-- ======================================================== -->
+  <section id="inquiry" class="py-24 text-white" style="background: linear-gradient(160deg, #0b436a 0%, #082f47 100%);">
+    <div class="max-w-[1160px] w-[92%] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left: Inquiry Content & Perks -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="section-tag dark">BOOK APPOINTMENT</span>
+          
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white font-head leading-tight">
+            Get Your Smile Checked Today
+          </h2>
+
+          <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
+            Fill the form and generate your instant digital consultation pass. Our desk will confirm your appointment at R Parksyde Business Avenue with zero waiting time.
+          </p>
+
+          <!-- 4 Perks with warm gold icons matching Maid Dental -->
+          <div class="space-y-4 pt-2 text-xs sm:text-sm text-slate-100">
+            <div class="flex items-start gap-3">
+              <span class="text-[#f6c877] text-base shrink-0 mt-0.5">⚡</span>
+              <span><strong>Instant appointment pass</strong> with zero waiting queue</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-[#f6c877] text-base shrink-0 mt-0.5">🩻</span>
+              <span><strong>In-clinic digital X-ray</strong> included in consultation checkup</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-[#f6c877] text-base shrink-0 mt-0.5">🕒</span>
+              <span><strong>Mon – Sat · 10 AM – 2 PM &amp; 5 PM – 9 PM</strong> OPD slots</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-[#f6c877] text-base shrink-0 mt-0.5">🔒</span>
+              <span><strong>Your details stay 100% private</strong> with clinic reception</span>
+            </div>
+          </div>
+
+          <div class="pt-4 p-5 rounded-2xl bg-white/5 border border-white/10 text-xs text-slate-300">
+            📍 <strong>Clinic Address:</strong> Shop 14-15, R Parksyde Business Avenue, Indira Nagar - Pathardi Road, Nashik.<br>
+            📞 <strong>Direct Helpline:</strong> +91 98230 00000
+          </div>
+        </div>
+
+        <!-- Right: Inquiry Form Card -->
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-[28px] p-8 sm:p-10 shadow-2xl text-[#10293d]">
+            
+            <div id="bookingFormContainer">
+              <div class="pb-4 border-b border-slate-100 mb-6">
+                <h3 class="text-2xl font-black text-[#082f47] font-head">Appointment Inquiry</h3>
+                <p class="text-xs text-[#4a6070] mt-1">We usually respond within a few hours on working days.</p>
+              </div>
+
+              <form onsubmit="handlePassGeneration(event)" class="space-y-4">
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-[#10293d] mb-1">Full Name *</label>
+                    <input type="text" id="inqName" placeholder="e.g. Rahul Patil" required class="w-full px-4 py-3 text-xs sm:text-sm bg-[#f5fafd] border border-[#1180c4]/20 rounded-xl focus:ring-2 focus:ring-[#0e639c] outline-none text-[#10293d]">
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-[#10293d] mb-1">Mobile Number *</label>
+                    <input type="tel" id="inqPhone" placeholder="10-digit mobile number" required pattern="[0-9]{10}" class="w-full px-4 py-3 text-xs sm:text-sm bg-[#f5fafd] border border-[#1180c4]/20 rounded-xl focus:ring-2 focus:ring-[#0e639c] outline-none text-[#10293d]">
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-[#10293d] mb-1">Treatment Needed</label>
+                  <select id="inqService" class="w-full px-4 py-3 text-xs sm:text-sm bg-[#f5fafd] border border-[#1180c4]/20 rounded-xl focus:ring-2 focus:ring-[#0e639c] outline-none text-[#10293d]">
+                    <option value="General Consultation & Digital X-Ray">General Consultation &amp; Digital X-Ray</option>
+                    <option value="Dental Implants">Dental Implants (Permanent Teeth)</option>
+                    <option value="Root Canal Treatment">Painless Single-Sitting Root Canal</option>
+                    <option value="Braces & Aligners">Braces &amp; Clear Invisible Aligners</option>
+                    <option value="Teeth Whitening">Teeth Whitening &amp; Cleaning</option>
+                    <option value="Smile Makeover">Smile Makeover &amp; Veneers</option>
+                    <option value="Pediatric Dentistry">Pediatric Gentle Child Care</option>
+                    <option value="Tooth Extraction">Tooth Extraction / Wisdom Tooth</option>
+                    <option value="Emergency Toothache SOS">Severe Toothache / Pain Emergency</option>
+                  </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-[#10293d] mb-1">Preferred Date</label>
+                    <input type="date" id="inqDate" required class="w-full px-4 py-3 text-xs sm:text-sm bg-[#f5fafd] border border-[#1180c4]/20 rounded-xl focus:ring-2 focus:ring-[#0e639c] outline-none text-[#10293d]">
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-[#10293d] mb-1">OPD Shift</label>
+                    <select id="inqShift" class="w-full px-4 py-3 text-xs sm:text-sm bg-[#f5fafd] border border-[#1180c4]/20 rounded-xl focus:ring-2 focus:ring-[#0e639c] outline-none text-[#10293d]">
+                      <option value="Morning (10:00 AM – 2:00 PM)">Morning: 10:00 AM – 2:00 PM</option>
+                      <option value="Evening (5:00 PM – 9:00 PM)">Evening: 5:00 PM – 9:00 PM</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-[#10293d] mb-1">Message (optional)</label>
+                  <textarea id="inqMessage" rows="2" placeholder="Describe your dental problem briefly…" class="w-full px-4 py-3 text-xs sm:text-sm bg-[#f5fafd] border border-[#1180c4]/20 rounded-xl focus:ring-2 focus:ring-[#0e639c] outline-none text-[#10293d]"></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary w-full py-4 text-sm font-bold active:scale-95 transition-all">
+                  Generate Digital Consultation Pass
+                </button>
+
+                <p class="text-[11px] text-[#4a6070] text-center mt-3">
+                  Your details are shared only with Pro Dentist Clinic for appointment purposes.
+                </p>
+              </form>
+            </div>
+
+            <!-- Stamped Pass Screen (Reveals On Submission) -->
+            <div id="bookingPassResult" class="hidden text-center space-y-5 py-4">
+              <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 mx-auto flex items-center justify-center text-3xl font-black">✓</div>
+              <div>
+                <h3 class="text-2xl font-black text-[#082f47] font-head">Appointment Pass Generated!</h3>
+                <p class="text-xs text-[#4a6070] mt-1">Your priority consultation pass has been recorded for Dr. Amit Shinde.</p>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-gradient-to-br from-[#082f47] to-[#0b436a] text-white text-left text-xs space-y-2.5 border border-[#1180c4]/40 shadow-xl">
+                <div class="flex justify-between items-center pb-3 border-b border-white/10">
+                  <span class="font-mono text-[#4cb9e8] font-bold text-sm" id="passCodeTag">PASS: PD-2026-4819</span>
+                  <span class="px-2.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-bold">CONFIRMED SLOT</span>
+                </div>
+                <div class="flex justify-between"><strong>Patient Name:</strong> <span id="passNameVal" class="text-white font-bold">-</span></div>
+                <div class="flex justify-between"><strong>Phone:</strong> <span id="passPhoneVal">-</span></div>
+                <div class="flex justify-between"><strong>Procedure:</strong> <span id="passServiceVal" class="text-[#f6c877] font-bold">-</span></div>
+                <div class="flex justify-between"><strong>Date &amp; Shift:</strong> <span id="passTimeVal">-</span></div>
+                <div class="flex justify-between"><strong>Clinic Venue:</strong> <span>Shop 14-15, R Parksyde Business Avenue</span></div>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <a id="passWhatsAppLink" href="#" target="_blank" class="btn-whatsapp flex-1 py-3.5 text-xs font-bold flex items-center justify-center gap-2">
+                  <span>Send Pass to WhatsApp Desk</span>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.592 2.654-.696c1.004.579 1.777.883 2.806.883 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.587-5.766-5.768-5.766zm9.969 5.766c0 5.503-4.467 9.97-9.969 9.97-1.748 0-3.385-.45-4.819-1.239l-5.212 1.366 1.39-5.077c-.88-1.488-1.39-3.218-1.39-5.02 0-5.503 4.468-9.97 9.97-9.97 5.503 0 9.97 4.467 9.97 9.97z"/></svg>
+                </a>
+                <button onclick="resetBookingForm()" class="px-6 py-3.5 rounded-full bg-slate-100 font-bold text-xs text-[#10293d] hover:bg-slate-200 transition-colors">
+                  Book Another
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 9: FOOTER (Matching Maid Dental 4-Col Grid)     -->
+  <!-- ======================================================== -->
+  <footer class="bg-[#082f47] text-slate-300 py-16 text-xs border-t border-[#0b436a]">
+    <div class="max-w-[1160px] w-[92%] mx-auto">
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        
+        <!-- Col 1: Brand Info -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-white text-[#0e639c] font-black text-lg flex items-center justify-center">
+              PD
+            </div>
+            <div>
+              <span class="block text-base font-extrabold text-white font-head">Pro Dentist</span>
+              <span class="block text-[9px] font-bold text-[#4cb9e8] tracking-widest uppercase">IMPLANT CENTRE · NASHIK</span>
+            </div>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-sm">
+            Trusted multi-speciality dental clinic in Nashik serving Indira Nagar Annex, Pathardi Road, and Parksyde Residences. Painless, ethical, and doctor-led dental care for the whole family.
+          </p>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-bold text-white text-sm font-head">Quick Links</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="#doctor" class="hover:text-white transition-colors">Our Doctor</a></li>
+            <li><a href="#why-us" class="hover:text-white transition-colors">Why Choose Us</a></li>
+            <li><a href="#reviews" class="hover:text-white transition-colors">Patient Reviews</a></li>
+            <li><a href="#location" class="hover:text-white transition-colors">Our Location</a></li>
+            <li><a href="#inquiry" class="hover:text-white transition-colors">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Treatments -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-bold text-white text-sm font-head">Treatments</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li><a href="#services" class="hover:text-white transition-colors">Dental Implants</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Single-Sitting Root Canal</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Clear Aligners &amp; Braces</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Teeth Whitening</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Smile Makeover</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Pediatric Dentistry</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Hours -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-bold text-white text-sm font-head">Clinic Contact</h4>
+          <div class="text-slate-400 space-y-2 leading-relaxed">
+            <p>Shop 14 &amp; 15, Ground Floor, R Parksyde Business Avenue, Indira Nagar - Pathardi Road, Nashik - 422010.</p>
+            <p>📞 Phone: <a href="tel:+919823000000" class="text-white font-bold hover:underline">+91 98230 00000</a></p>
+            <p>🕒 Mon – Sat: 10 AM – 2 PM &amp; 5 PM – 9 PM</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-500 text-[11px]">
+        <div>
+          © 2026 Pro Dentist Dental Care &amp; Implant Centre. All rights reserved.
+        </div>
+        <div>
+          Made with <span class="text-[#f6c877]">❤</span> for healthy smiles in Nashik
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ======================================================== -->
+  <!-- FLOATING ACTION BUTTONS (Matching Maid Dental)           -->
+  <!-- ======================================================== -->
+  <div class="fixed bottom-6 right-6 z-40 flex flex-col items-center gap-3">
+    
+    <!-- Floating Call Button -->
+    <a href="tel:+919823000000" aria-label="Call Pro Dentist Clinic" class="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-gradient-to-tr from-[#0e639c] to-[#219fdc] text-white flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+    </a>
+
+    <!-- Floating WhatsApp Button (Animated Pulsing Ripple) -->
+    <a href="https://wa.me/919823000000?text=Hello%20Pro%20Dentist%20Clinic.%20I%20would%20like%20to%20book%20a%20dental%20appointment." target="_blank" aria-label="Chat on WhatsApp" class="pulse-whatsapp w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-gradient-to-tr from-[#27b43e] to-[#128c7e] text-white flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all">
+      <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.592 2.654-.696c1.004.579 1.777.883 2.806.883 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.587-5.766-5.768-5.766zm9.969 5.766c0 5.503-4.467 9.97-9.969 9.97-1.748 0-3.385-.45-4.819-1.239l-5.212 1.366 1.39-5.077c-.88-1.488-1.39-3.218-1.39-5.02 0-5.503 4.468-9.97 9.97-9.97 5.503 0 9.97 4.467 9.97 9.97z"/></svg>
+    </a>
+
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- JAVASCRIPT FOR INTERACTION (Navbar, Drawer, Booking Pass) -->
+  <!-- ======================================================== -->
+  <script>
+    // Scrolled Navbar Glass Effect
+    window.addEventListener('scroll', function() {
+      const nav = document.getElementById('navbar');
+      if (window.scrollY > 30) {
+        nav.classList.add('nav-scrolled');
+      } else {
+        nav.classList.remove('nav-scrolled');
+      }
+    });
+
+    // Mobile Menu Toggle
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileDrawer');
+      if (drawer.classList.contains('hidden')) {
+        drawer.classList.remove('hidden');
+        drawer.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      } else {
+        drawer.classList.add('hidden');
+        drawer.classList.remove('flex');
+        document.body.style.overflow = 'auto';
+      }
+    }
+
+    // Set Default Min Date to Today
+    document.addEventListener("DOMContentLoaded", function() {
+      const today = new Date().toISOString().split('T')[0];
+      const dateInp = document.getElementById('inqDate');
+      if (dateInp) {
+        dateInp.min = today;
+        dateInp.value = today;
+      }
+    });
+
+    // Instant Pass Generation & WhatsApp Formatting
+    function handlePassGeneration(e) {
+      e.preventDefault();
+      const name = document.getElementById('inqName').value.trim();
+      const phone = document.getElementById('inqPhone').value.trim();
+      const service = document.getElementById('inqService').value;
+      const date = document.getElementById('inqDate').value;
+      const shift = document.getElementById('inqShift').value;
+      const message = document.getElementById('inqMessage').value.trim();
+
+      const randomNum = Math.floor(1000 + Math.random() * 9000);
+      const passId = "PD-2026-" + randomNum;
+
+      document.getElementById('passCodeTag').innerText = "PASS: " + passId;
+      document.getElementById('passNameVal').innerText = name;
+      document.getElementById('passPhoneVal').innerText = phone;
+      document.getElementById('passServiceVal').innerText = service;
+      document.getElementById('passTimeVal').innerText = date + " (" + shift + ")";
+
+      // Format WhatsApp pre-filled message
+      let waText = `*New Appointment Booking - Pro Dentist Nashik*%0A%0A*Pass ID:* ${passId}%0A*Patient:* ${name}%0A*Phone:* ${phone}%0A*Treatment:* ${service}%0A*Date:* ${date}%0A*Shift:* ${shift}%0A*Venue:* Shop 14-15, R Parksyde Business Avenue, Nashik`;
+      if (message) {
+        waText += `%0A*Note:* ${encodeURIComponent(message)}`;
+      }
+
+      document.getElementById('passWhatsAppLink').href = `https://wa.me/919823000000?text=${waText}`;
+
+      document.getElementById('bookingFormContainer').classList.add('hidden');
+      document.getElementById('bookingPassResult').classList.remove('hidden');
+    }
+
+    function resetBookingForm() {
+      document.getElementById('bookingPassResult').classList.add('hidden');
+      document.getElementById('bookingFormContainer').classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
