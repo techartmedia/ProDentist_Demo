@@ -27,7 +27,7 @@ export const ReviewsSection: React.FC = () => {
   const currentReview = GOOGLE_REVIEWS[activeIndex];
 
   return (
-    <section id="reviews" className="bg-white py-16 sm:py-20 lg:py-24">
+    <section id="reviews" className="scroll-mt-20 bg-white py-14 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>

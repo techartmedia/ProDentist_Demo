@@ -32,7 +32,7 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
     TREATMENTS.find((item) => item.id === selectedId) ?? TREATMENTS[0];
 
   return (
-    <section id="treatments" className="bg-white py-16 sm:py-20 lg:py-24">
+    <section id="treatments" className="scroll-mt-20 bg-white py-14 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
@@ -57,7 +57,7 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
           </a>
         </div>
 
-        <div className="mt-10 grid gap-8 lg:grid-cols-12">
+        <div className="mt-10 grid items-stretch gap-8 lg:grid-cols-12">
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
             {TREATMENTS.map((item) => {
               const isSelected = item.id === activeTreatment.id;
@@ -100,8 +100,8 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
             })}
           </div>
 
-          <div className="lg:col-span-5">
-            <div className="sticky top-24 overflow-hidden rounded-3xl border border-[#D0EFF5] bg-[#F8FEFF] shadow-sm">
+          <div className="flex flex-col lg:col-span-5">
+            <div className="flex h-full flex-col overflow-hidden rounded-3xl border border-[#D0EFF5] bg-[#F8FEFF] shadow-sm">
               <div className="overflow-hidden border-b border-[#D0EFF5]">
                 <img
                   src="/images/implants-whitening.jpg"
@@ -109,31 +109,33 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
                   className="aspect-[4/3] w-full object-cover"
                 />
               </div>
-              <div className="p-6 sm:p-7">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[#047857]">
-                  Selected Treatment Focus
-                </span>
-                <h3 className="mt-1.5 font-display text-2xl font-bold text-[#0F2933]">
-                  {activeTreatment.title}
-                </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#334E58]">
-                  {activeTreatment.description}
-                </p>
+              <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
+                <div>
+                  <span className="text-xs font-semibold uppercase tracking-wider text-[#047857]">
+                    Selected Treatment Focus
+                  </span>
+                  <h3 className="mt-1.5 font-display text-2xl font-bold text-[#0F2933]">
+                    {activeTreatment.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#334E58]">
+                    {activeTreatment.description}
+                  </p>
 
-                <ul className="mt-5 space-y-2.5 border-t border-[#D0EFF5] pt-5">
-                  {activeTreatment.highlights.map((point) => (
-                    <li
-                      key={point}
-                      className="flex items-start gap-2.5 text-sm font-medium text-[#0F2933]"
-                    >
-                      <CheckCircle2
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#059669]"
-                        aria-hidden="true"
-                      />
-                      <span>{point}</span>
-                    </li>
-                  ))}
-                </ul>
+                  <ul className="mt-5 space-y-2.5 border-t border-[#D0EFF5] pt-5">
+                    {activeTreatment.highlights.map((point) => (
+                      <li
+                        key={point}
+                        className="flex items-start gap-2.5 text-sm font-medium text-[#0F2933]"
+                      >
+                        <CheckCircle2
+                          className="mt-0.5 h-4 w-4 shrink-0 text-[#059669]"
+                          aria-hidden="true"
+                        />
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
 
                 <div className="mt-6">
                   <a

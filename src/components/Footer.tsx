@@ -86,7 +86,16 @@ export const Footer: React.FC = () => {
           <p>
             © {new Date().getFullYear()} {CLINIC_INFO.brandFull}. All rights reserved.
           </p>
-          <p>Mon–Sat: 10:00 AM – 8:00 PM · Sunday: Closed</p>
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <span>Mon–Sat: 10:00 AM – 8:00 PM · Sunday: Closed</span>
+            <span aria-hidden="true" className="hidden text-white/25 sm:inline">
+              |
+            </span>
+            <span className="font-medium text-[#E2F3F7]">
+              Powered by{' '}
+              <span className="font-bold tracking-wide text-[#22D3EE]">TechArtMedia</span>
+            </span>
+          </div>
         </div>
       </div>
     </footer>

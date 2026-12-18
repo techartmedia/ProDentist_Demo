@@ -8,7 +8,7 @@ export const DoctorApproachSection: React.FC = () => {
   return (
     <section
       id="doctor"
-      className="border-y border-[#D0EFF5] bg-gradient-to-b from-[#F4FCFE] to-white py-16 sm:py-20 lg:py-24"
+      className="scroll-mt-20 border-y border-[#D0EFF5] bg-gradient-to-b from-[#F4FCFE] to-white py-14 sm:py-16 lg:py-20"
     >
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
         <div className="lg:col-span-5">
