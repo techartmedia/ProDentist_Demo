@@ -40,7 +40,7 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
               Clinical Specialties
             </span>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-[#0F2933] sm:text-4xl">
-              Comprehensive Dental Care, Tailored Around Comfort
+              Specialized Dental &amp; Implant Treatments
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#475569]">
               From single-tooth implants and gentle root canals to shade-calibrated teeth whitening,

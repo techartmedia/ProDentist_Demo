@@ -37,10 +37,10 @@ export const DoctorApproachSection: React.FC = () => {
 
         <div className="lg:col-span-7">
           <span className="inline-flex items-center rounded-full bg-[#ECFEFF] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#0E7490] ring-1 ring-[#A5F3FC]">
-            Meet Your Dentist
+            Lead Clinician &amp; Practice
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-[#0F2933] sm:text-4xl">
-            Unhurried Consultations &amp; Painless Precision
+            Clinical Precision &amp; Patient-First Oral Care
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#334E58]">
             Patients across Indiranagar and Pathardi Phata consistently highlight{' '}

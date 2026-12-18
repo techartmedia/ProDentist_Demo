@@ -24,22 +24,22 @@ export const Footer: React.FC = () => {
           <ul className="mt-3 space-y-2.5 text-sm text-[#B9DCE4]">
             <li>
               <a href="#treatments" className="hover:text-white">
-                Treatments &amp; Implants
+                Clinical Services
               </a>
             </li>
             <li>
               <a href="#doctor" className="hover:text-white">
-                About Dr. Pooja
+                About Practice
               </a>
             </li>
             <li>
               <a href="#reviews" className="hover:text-white">
-                5.0★ Google Reviews
+                Patient Testimonials
               </a>
             </li>
             <li>
               <a href="#book-appointment" className="hover:text-white">
-                Book Appointment
+                Schedule Consultation
               </a>
             </li>
           </ul>
@@ -47,7 +47,7 @@ export const Footer: React.FC = () => {
 
         <div className="md:col-span-4">
           <h3 className="font-display text-sm font-bold uppercase tracking-wider text-white">
-            Contact &amp; Clinic Desk
+            Clinic Address &amp; Contact
           </h3>
           <ul className="mt-3 space-y-3 text-sm text-[#B9DCE4]">
             <li className="flex items-start gap-2.5">

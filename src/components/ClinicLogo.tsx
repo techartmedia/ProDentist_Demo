@@ -50,7 +50,7 @@ export const ClinicLogo: React.FC<ClinicLogoProps> = ({
           />
         </svg>
       </div>
-      <div className="flex flex-col leading-tight">
+      <div className="flex flex-col leading-tight whitespace-nowrap">
         <span
           className={`font-display text-lg font-bold tracking-tight ${
             inverted ? 'text-white' : 'text-[#0F2933]'
@@ -60,11 +60,11 @@ export const ClinicLogo: React.FC<ClinicLogoProps> = ({
         </span>
         {showSubtitle && (
           <span
-            className={`text-[11px] font-medium tracking-wide uppercase ${
+            className={`text-[10px] sm:text-[11px] font-semibold tracking-wide uppercase ${
               inverted ? 'text-[#A5F3FC]' : 'text-[#0E7490]'
             }`}
           >
-            {CLINIC_INFO.tagline}
+            Dental Care &amp; Implant Centre
           </span>
         )}
       </div>

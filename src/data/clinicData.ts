@@ -32,7 +32,7 @@ export const CLINIC_INFO = {
   phoneDisplay: '072767 84546',
   phoneHref: 'tel:+917276784546',
   whatsappHref:
-    'https://wa.me/917276784546?text=Hello%20Dr.%20Pooja%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Pro%20Dentist%20Dental%20Care.',
+    'https://wa.me/917276784546?text=Hello%20Pro%20Dentist%20Dental%20Care%20%26%20Implant%20Centre%2C%20I%20would%20like%20to%20schedule%20an%20appointment%20with%20Dr.%20Pooja%20Jagtap%20Chavan.',
   mapsLink: 'https://share.google/taKAx3wVuVPSHVyu3',
   plusCode: 'WQXF+2W Nashik, Maharashtra',
   addressLine1: 'Shop No. 208, Silicon Business Centre',

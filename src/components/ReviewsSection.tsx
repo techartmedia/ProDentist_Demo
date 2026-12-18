@@ -35,7 +35,7 @@ export const ReviewsSection: React.FC = () => {
               Verified Google Reviews
             </span>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-[#0F2933] sm:text-4xl">
-              5.0★ Rated by Nashik Families
+              Trusted Patient Testimonials (5.0★ Rated)
             </h2>
             <p className="mt-2.5 max-w-2xl text-base text-[#475569]">
               Every one of our {CLINIC_INFO.reviewCount} Google reviews is a 5-star rating—praising

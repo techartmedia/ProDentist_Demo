@@ -78,7 +78,7 @@ export const HeroSection: React.FC = () => {
           </div>
 
           <h1 className="font-display text-4xl font-extrabold tracking-tight text-[#0F2933] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
-            Gentle, Advanced Dental &amp; Implant Care in{' '}
+            Precision Implant Dentistry &amp; Gentle Oral Care in{' '}
             <span className="text-[#0E7490]">Pathardi Phata, Nashik</span>
           </h1>
 

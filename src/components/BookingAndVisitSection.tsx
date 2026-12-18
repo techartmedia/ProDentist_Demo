@@ -50,7 +50,7 @@ export const BookingAndVisitSection: React.FC<BookingAndVisitSectionProps> = ({
   };
 
   const whatsappConfirmUrl = `https://wa.me/917276784546?text=${encodeURIComponent(
-    `Hello Dr. Pooja, I would like to book an appointment at Pro Dentist Dental Care.\n` +
+    `Hello Pro Dentist Dental Care & Implant Centre (Dr. Pooja Jagtap Chavan), I would like to schedule an appointment.\n` +
       `Patient Name: ${name || 'Patient'}\n` +
       `Phone: ${phone || 'Not provided'}\n` +
       `Treatment: ${treatment}\n` +
@@ -71,7 +71,7 @@ export const BookingAndVisitSection: React.FC<BookingAndVisitSectionProps> = ({
                 Appointments Recommended
               </span>
               <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-[#0F2933]">
-                Book Your Visit with Dr. Pooja
+                Schedule a Clinical Consultation
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-[#475569]">
                 Request a consultation slot below and send it straight to our clinic desk via
@@ -166,7 +166,7 @@ export const BookingAndVisitSection: React.FC<BookingAndVisitSectionProps> = ({
                         type="text"
                         value={name}
                         onChange={(e) => setName(e.target.value)}
-                        placeholder="e.g., Aarav Sharma"
+                        placeholder="Enter patient's full name"
                         required
                         className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F2933] placeholder:text-[#94A3B8] focus:border-[#0891B2] focus:outline-none focus:ring-2 focus:ring-[#0891B2]/20"
                       />
@@ -183,7 +183,7 @@ export const BookingAndVisitSection: React.FC<BookingAndVisitSectionProps> = ({
                         type="tel"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        placeholder="e.g., 98230 XXXXX"
+                        placeholder="Enter 10-digit mobile number"
                         required
                         className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F2933] placeholder:text-[#94A3B8] focus:border-[#0891B2] focus:outline-none focus:ring-2 focus:ring-[#0891B2]/20"
                       />
@@ -252,7 +252,7 @@ export const BookingAndVisitSection: React.FC<BookingAndVisitSectionProps> = ({
                       rows={3}
                       value={notes}
                       onChange={(e) => setNotes(e.target.value)}
-                      placeholder="Share any tooth sensitivity, pain, or questions for Dr. Pooja..."
+                      placeholder="Share any tooth sensitivity, discomfort, or questions for Dr. Pooja Jagtap Chavan..."
                       className="mt-1.5 w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F2933] placeholder:text-[#94A3B8] focus:border-[#0891B2] focus:outline-none focus:ring-2 focus:ring-[#0891B2]/20"
                     />
                   </div>

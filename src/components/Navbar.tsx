@@ -4,53 +4,55 @@ import { ClinicLogo } from './ClinicLogo';
 import { CLINIC_INFO } from '../data/clinicData';
 
 const NAV_LINKS = [
-  { label: 'Treatments', href: '#treatments' },
-  { label: 'Dr. Pooja', href: '#doctor' },
-  { label: 'Patient Reviews', href: '#reviews' },
-  { label: 'Visit & Hours', href: '#visit' },
+  { label: 'Services', href: '#treatments' },
+  { label: 'About Practice', href: '#doctor' },
+  { label: 'Testimonials', href: '#reviews' },
+  { label: 'Contact & Hours', href: '#visit' },
 ];
 
 export const Navbar: React.FC = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#D0EFF5] bg-white/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-40 border-b border-[#D0EFF5] bg-white/95 backdrop-blur-md">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6 xl:px-8">
         <ClinicLogo />
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary navigation">
+        <nav className="hidden items-center gap-3 lg:flex xl:gap-7" aria-label="Primary navigation">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-[#334E58] transition-colors duration-150 hover:text-[#0E7490] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] focus-visible:ring-offset-2 rounded-md px-1.5 py-1"
+              className="whitespace-nowrap rounded-md px-1.5 py-1 text-sm font-medium text-[#334E58] transition-colors duration-150 hover:text-[#0E7490] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] focus-visible:ring-offset-2"
             >
               {link.label}
             </a>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden shrink-0 items-center gap-2.5 lg:flex xl:gap-3">
           <a
             href={CLINIC_INFO.phoneHref}
-            className="inline-flex items-center gap-2 rounded-xl border border-[#BAE6FD] bg-[#F0FDFF] px-3.5 py-2.5 text-sm font-semibold text-[#0E7490] transition-colors duration-150 hover:bg-[#E0F7FA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] focus-visible:ring-offset-2"
+            aria-label={`Call clinic at ${CLINIC_INFO.phoneDisplay}`}
+            title={`Call ${CLINIC_INFO.phoneDisplay}`}
+            className="inline-flex h-10 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[#BAE6FD] bg-[#F0FDFF] px-3 text-sm font-semibold text-[#0E7490] transition-colors duration-150 hover:bg-[#E0F7FA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] focus-visible:ring-offset-2 xl:px-3.5"
           >
-            <Phone className="h-4 w-4" aria-hidden="true" />
-            <span>{CLINIC_INFO.phoneDisplay}</span>
+            <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span className="hidden xl:inline">{CLINIC_INFO.phoneDisplay}</span>
           </a>
           <a
             href="#book-appointment"
-            className="inline-flex items-center gap-2 rounded-xl bg-[#047857] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-150 hover:bg-[#065F46] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] focus-visible:ring-offset-2"
+            className="inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-xl bg-[#047857] px-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-150 hover:bg-[#065F46] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] focus-visible:ring-offset-2 xl:px-4"
           >
-            <Calendar className="h-4 w-4" aria-hidden="true" />
-            <span>Book Visit</span>
+            <Calendar className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span>Book Appointment</span>
           </a>
         </div>
 
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#D0EFF5] bg-white text-[#0F2933] md:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2]"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#D0EFF5] bg-white text-[#0F2933] lg:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2]"
           aria-expanded={mobileOpen}
           aria-controls="mobile-menu"
           aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
@@ -62,7 +64,7 @@ export const Navbar: React.FC = () => {
       {mobileOpen && (
         <div
           id="mobile-menu"
-          className="border-t border-[#D0EFF5] bg-white px-4 pb-5 pt-3 md:hidden"
+          className="border-t border-[#D0EFF5] bg-white px-4 pb-5 pt-3 lg:hidden"
         >
           <nav className="flex flex-col gap-1" aria-label="Mobile navigation">
             {NAV_LINKS.map((link) => (
