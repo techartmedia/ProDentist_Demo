@@ -91,10 +91,17 @@ export const Footer: React.FC = () => {
             <span aria-hidden="true" className="hidden text-white/25 sm:inline">
               |
             </span>
-            <span className="font-medium text-[#E2F3F7]">
+            <a
+              href="https://techartmedia.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded px-1 py-0.5 font-medium text-[#E2F3F7] transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#22D3EE]"
+            >
               Powered by{' '}
-              <span className="font-bold tracking-wide text-[#22D3EE]">TechArtMedia</span>
-            </span>
+              <span className="font-bold tracking-wide text-[#22D3EE] underline decoration-[#22D3EE]/50 underline-offset-4 hover:decoration-[#22D3EE]">
+                TechArtMedia
+              </span>
+            </a>
           </div>
         </div>
       </div>
