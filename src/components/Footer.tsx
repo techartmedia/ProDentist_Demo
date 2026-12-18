@@ -82,11 +82,11 @@ export const Footer: React.FC = () => {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-5 text-xs text-[#9CC7D2] sm:flex-row sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-center text-xs text-[#9CC7D2] sm:flex-row sm:px-6 sm:text-left lg:px-8">
           <p>
             © {new Date().getFullYear()} {CLINIC_INFO.brandFull}. All rights reserved.
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 sm:justify-end">
             <span>Mon–Sat: 10:00 AM – 8:00 PM · Sunday: Closed</span>
             <span aria-hidden="true" className="hidden text-white/25 sm:inline">
               |

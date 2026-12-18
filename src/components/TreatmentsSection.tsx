@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import {
   ArrowRight,
   CheckCircle2,
@@ -28,8 +28,17 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
   onSelectTreatmentForBooking,
 }) => {
   const [selectedId, setSelectedId] = useState<string>(TREATMENTS[0].id);
+  const focusPanelRef = useRef<HTMLDivElement>(null);
+
   const activeTreatment =
     TREATMENTS.find((item) => item.id === selectedId) ?? TREATMENTS[0];
+
+  const handleSelectTreatment = (id: string) => {
+    setSelectedId(id);
+    if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+      focusPanelRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  };
 
   return (
     <section id="treatments" className="scroll-mt-20 bg-white py-14 sm:py-16 lg:py-20">
@@ -42,18 +51,17 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-[#0F2933] sm:text-4xl">
               Specialized Dental &amp; Implant Treatments
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-[#475569]">
-              From single-tooth implants and gentle root canals to shade-calibrated teeth whitening,
-              every procedure begins with clear, transparent explanations so you always know what
-              to expect.
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#475569]">
+              From single-tooth implants and gentle root canals to teeth whitening, every treatment
+              begins with clear, transparent clinical explanations.
             </p>
           </div>
           <a
             href="#book-appointment"
-            className="inline-flex items-center gap-2 self-start text-sm font-semibold text-[#0E7490] transition-colors hover:text-[#0891B2] lg:self-auto"
+            className="inline-flex items-center gap-2 self-start whitespace-nowrap text-sm font-semibold text-[#0E7490] transition-colors hover:text-[#0891B2] lg:self-auto"
           >
             <span>Schedule a clinical consultation</span>
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
           </a>
         </div>
 
@@ -65,16 +73,16 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
                 <button
                   key={item.id}
                   type="button"
-                  onClick={() => setSelectedId(item.id)}
-                  className={`group cursor-pointer rounded-2xl border p-5 text-left transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] ${
+                  onClick={() => handleSelectTreatment(item.id)}
+                  className={`group flex h-full cursor-pointer flex-col rounded-2xl border p-5 text-left transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] ${
                     isSelected
                       ? 'border-[#0891B2] bg-[#F0FDFF] shadow-md shadow-[#0891B2]/10'
                       : 'border-[#E2EFF3] bg-white hover:border-[#A5F3FC] hover:bg-[#F8FEFF]'
                   }`}
                 >
-                  <div className="flex items-start justify-between gap-3">
+                  <div className="flex w-full items-start justify-between gap-3">
                     <div
-                      className={`inline-flex h-11 w-11 items-center justify-center rounded-xl transition-colors ${
+                      className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition-colors ${
                         isSelected
                           ? 'bg-[#0E7490] text-white'
                           : 'bg-[#ECFEFF] text-[#0E7490] group-hover:bg-[#CFFAFE]'
@@ -100,7 +108,7 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
             })}
           </div>
 
-          <div className="flex flex-col lg:col-span-5">
+          <div ref={focusPanelRef} className="flex flex-col lg:col-span-5">
             <div className="flex h-full flex-col overflow-hidden rounded-3xl border border-[#D0EFF5] bg-[#F8FEFF] shadow-sm">
               <div className="overflow-hidden border-b border-[#D0EFF5]">
                 <img
@@ -141,10 +149,10 @@ export const TreatmentsSection: React.FC<TreatmentsSectionProps> = ({
                   <a
                     href="#book-appointment"
                     onClick={() => onSelectTreatmentForBooking(activeTreatment.title)}
-                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-[#0E7490] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#155E75] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] focus-visible:ring-offset-2"
+                    className="inline-flex h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#0E7490] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#155E75] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] focus-visible:ring-offset-2"
                   >
-                    <span>Book Consultation for {activeTreatment.title}</span>
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    <span>Book This Consultation</span>
+                    <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                   </a>
                 </div>
               </div>

@@ -48,7 +48,7 @@ export const HeroSection: React.FC = () => {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-gradient-to-b from-[#ECFEFF] via-[#F4FCFE] to-[#F8FEFF] pb-16 pt-10 sm:pb-20 sm:pt-14 lg:pb-24 lg:pt-16"
+      className="relative overflow-hidden bg-gradient-to-b from-[#ECFEFF] via-[#F4FCFE] to-[#F8FEFF] pb-14 pt-10 sm:pb-16 sm:pt-12 lg:pb-20 lg:pt-14"
     >
       <div
         aria-hidden="true"
@@ -59,55 +59,57 @@ export const HeroSection: React.FC = () => {
         className="pointer-events-none absolute -left-24 bottom-0 h-80 w-80 rounded-full bg-[#10B981]/10 blur-3xl"
       />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
-        <div className="lg:col-span-6">
-          <div className="mb-5 flex flex-wrap items-center gap-2.5">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#A5F3FC] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0E7490] shadow-xs">
-              <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" aria-hidden="true" />
-              <span>{CLINIC_INFO.rating} ★ ({CLINIC_INFO.reviewCount} Verified Google Reviews)</span>
-            </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D1FAE5] bg-[#ECFDF5] px-3 py-1.5 text-xs font-semibold text-[#047857]">
-              <span
-                className={`h-2 w-2 rounded-full ${
-                  status.isOpenNow ? 'bg-[#059669]' : 'bg-amber-500'
-                }`}
-                aria-hidden="true"
-              />
-              <span>{status.label}</span>
-            </span>
+      <div className="relative mx-auto grid max-w-7xl items-stretch gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
+        <div className="flex flex-col justify-between lg:col-span-6">
+          <div>
+            <div className="mb-5 flex flex-wrap items-center gap-2.5">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#A5F3FC] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0E7490] shadow-xs">
+                <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" aria-hidden="true" />
+                <span>{CLINIC_INFO.rating} ({CLINIC_INFO.reviewCount} Verified Google Reviews)</span>
+              </span>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D1FAE5] bg-[#ECFDF5] px-3 py-1.5 text-xs font-semibold text-[#047857]">
+                <span
+                  className={`h-2 w-2 rounded-full ${
+                    status.isOpenNow ? 'bg-[#059669]' : 'bg-amber-500'
+                  }`}
+                  aria-hidden="true"
+                />
+                <span>{status.label}</span>
+              </span>
+            </div>
+
+            <h1 className="font-display text-4xl font-extrabold tracking-tight text-[#0F2933] sm:text-5xl lg:text-[3.1rem] lg:leading-[1.12]">
+              Precision Implant Dentistry &amp; Gentle Oral Care in{' '}
+              <span className="text-[#0E7490]">Pathardi Phata, Nashik</span>
+            </h1>
+
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-[#334E58] sm:text-lg">
+              Led by <strong className="font-semibold text-[#0F2933]">{CLINIC_INFO.doctorName}</strong>,{' '}
+              {CLINIC_INFO.brandFull} brings painless root canals, precision dental implants, and
+              calm family dentistry together under one hygienic, modern roof.
+            </p>
+
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <a
+                href="#book-appointment"
+                className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#047857] px-6 text-base font-semibold text-white shadow-md shadow-[#047857]/20 transition-all duration-150 hover:bg-[#065F46] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] focus-visible:ring-offset-2"
+              >
+                <Calendar className="h-5 w-5 shrink-0" aria-hidden="true" />
+                <span>Book Appointment</span>
+              </a>
+              <a
+                href={CLINIC_INFO.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[#A5F3FC] bg-white px-6 text-base font-semibold text-[#0E7490] shadow-xs transition-all duration-150 hover:border-[#0891B2] hover:bg-[#ECFEFF] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] focus-visible:ring-offset-2"
+              >
+                <MessageCircle className="h-5 w-5 shrink-0" aria-hidden="true" />
+                <span>WhatsApp Clinic</span>
+              </a>
+            </div>
           </div>
 
-          <h1 className="font-display text-4xl font-extrabold tracking-tight text-[#0F2933] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
-            Precision Implant Dentistry &amp; Gentle Oral Care in{' '}
-            <span className="text-[#0E7490]">Pathardi Phata, Nashik</span>
-          </h1>
-
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#334E58] sm:text-lg">
-            Led by <strong className="font-semibold text-[#0F2933]">{CLINIC_INFO.doctorName}</strong>,{' '}
-            {CLINIC_INFO.brandFull} brings painless root canals, precision dental implants, and
-            calm family dentistry together under one hygienic, modern roof.
-          </p>
-
-          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a
-              href="#book-appointment"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#047857] px-6 py-3 text-base font-semibold text-white shadow-md shadow-[#047857]/20 transition-all duration-150 hover:bg-[#065F46] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] focus-visible:ring-offset-2"
-            >
-              <Calendar className="h-5 w-5" aria-hidden="true" />
-              <span>Book Appointment</span>
-            </a>
-            <a
-              href={CLINIC_INFO.whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-[#A5F3FC] bg-white px-6 py-3 text-base font-semibold text-[#0E7490] shadow-xs transition-all duration-150 hover:border-[#0891B2] hover:bg-[#ECFEFF] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0891B2] focus-visible:ring-offset-2"
-            >
-              <MessageCircle className="h-5 w-5" aria-hidden="true" />
-              <span>WhatsApp Clinic</span>
-            </a>
-          </div>
-
-          <dl className="mt-9 grid grid-cols-1 gap-4 border-t border-[#D0EFF5] pt-6 sm:grid-cols-3">
+          <dl className="mt-8 grid grid-cols-1 gap-4 border-t border-[#D0EFF5] pt-6 sm:grid-cols-3">
             <div className="flex items-start gap-2.5">
               <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#0E7490]" aria-hidden="true" />
               <div>
@@ -115,7 +117,7 @@ export const HeroSection: React.FC = () => {
                   Care Standard
                 </dt>
                 <dd className="mt-0.5 text-sm font-semibold text-[#0F2933]">
-                  Painless &amp; Clear Explanations
+                  Painless &amp; Clear Guidance
                 </dd>
               </div>
             </div>
@@ -125,8 +127,8 @@ export const HeroSection: React.FC = () => {
                 <dt className="text-xs font-semibold uppercase tracking-wider text-[#475569]">
                   Clinic Hours
                 </dt>
-                <dd className="mt-0.5 text-sm font-semibold text-[#0F2933]">
-                  Mon–Sat · 10 AM – 8 PM
+                <dd className="mt-0.5 whitespace-nowrap text-sm font-semibold text-[#0F2933]">
+                  Mon–Sat · 10 AM–8 PM
                 </dd>
               </div>
             </div>
@@ -144,34 +146,38 @@ export const HeroSection: React.FC = () => {
           </dl>
         </div>
 
-        <div className="lg:col-span-6">
-          <div className="relative mx-auto max-w-xl lg:max-w-none">
-            <div className="overflow-hidden rounded-3xl border border-[#CBEBF2] bg-white p-2.5 shadow-xl shadow-[#0E7490]/10">
+        <div className="flex flex-col lg:col-span-6">
+          <div className="flex h-full flex-col justify-between rounded-3xl border border-[#CBEBF2] bg-white p-3 shadow-xl shadow-[#0E7490]/10">
+            <div className="relative flex-1 overflow-hidden rounded-2xl">
               <img
                 src="/images/clinic-suite.jpg"
                 alt="Spotless modern dental treatment suite at Pro Dentist Dental Care and Implant Centre in Nashik"
-                className="aspect-[16/10] w-full rounded-2xl object-cover"
+                className="h-full min-h-[240px] w-full object-cover sm:min-h-[320px]"
               />
             </div>
 
-            <div className="mt-4 grid grid-cols-2 gap-3 sm:absolute sm:-bottom-6 sm:left-6 sm:right-6 sm:mt-0">
-              <div className="rounded-2xl border border-[#D0EFF5] bg-white/95 p-3.5 shadow-lg backdrop-blur-sm">
+            <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div className="rounded-2xl border border-[#D0EFF5] bg-[#F8FEFF] p-3.5">
                 <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490]">
-                  <Sparkles className="h-4 w-4" aria-hidden="true" />
-                  <span>Specialties</span>
+                  <Sparkles className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>Clinical Focus</span>
                 </div>
                 <p className="mt-1 font-display text-sm font-bold text-[#0F2933]">
                   Implants, Painless RCT &amp; Smile Care
                 </p>
               </div>
-              <div className="rounded-2xl border border-[#D0EFF5] bg-white/95 p-3.5 shadow-lg backdrop-blur-sm">
-                <div className="flex items-center gap-1 text-amber-500" aria-hidden="true">
-                  <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                  <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                  <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                  <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                  <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                  <span className="ml-1 text-xs font-bold text-[#0F2933]">5.0 / 5.0</span>
+              <div className="rounded-2xl border border-[#D0EFF5] bg-[#F8FEFF] p-3.5">
+                <div className="flex items-center gap-1.5" aria-hidden="true">
+                  <div className="flex items-center gap-0.5">
+                    <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                    <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                    <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                    <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                    <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                  </div>
+                  <span className="whitespace-nowrap text-xs font-bold text-[#0F2933]">
+                    5.0 / 5.0
+                  </span>
                 </div>
                 <p className="mt-1 text-xs font-medium text-[#475569]">
                   Women-owned · Free on-site parking

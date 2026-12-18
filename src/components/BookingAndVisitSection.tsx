@@ -260,16 +260,16 @@ export const BookingAndVisitSection: React.FC<BookingAndVisitSectionProps> = ({
                   <div className="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center">
                     <button
                       type="submit"
-                      className="inline-flex min-h-[48px] cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#047857] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#065F46] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] focus-visible:ring-offset-2"
+                      className="inline-flex h-12 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#047857] px-6 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#065F46] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] focus-visible:ring-offset-2"
                     >
-                      <CalendarCheck2 className="h-4 w-4" aria-hidden="true" />
-                      <span>Prepare Appointment Request</span>
+                      <CalendarCheck2 className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span>Request Appointment</span>
                     </button>
                     <a
                       href={CLINIC_INFO.phoneHref}
-                      className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-[#BAE6FD] bg-[#F0FDFF] px-5 py-3 text-sm font-semibold text-[#0E7490] hover:bg-[#E0F7FA]"
+                      className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[#BAE6FD] bg-[#F0FDFF] px-5 text-sm font-semibold text-[#0E7490] hover:bg-[#E0F7FA]"
                     >
-                      <Phone className="h-4 w-4" aria-hidden="true" />
+                      <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
                       <span>Call {CLINIC_INFO.phoneDisplay}</span>
                     </a>
                   </div>
